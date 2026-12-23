@@ -33,4 +33,4 @@ jobs:
       # only required for workflows in private repositories
       actions: read
       contents: read
-    uses: yukihiko-shinoda/reusable-workflow-codeql-python/.github/workflows/workflow.yml@ca5a2fbce666756cb15aca6e3a33852588728909  # v1.0.0
+    uses: yukihiko-shinoda/reusable-workflow-codeql-python/.github/workflows/workflow.yml@f27f5e9390a84ebcb3aea55e0af560843e3781d5  # v1.0.1
